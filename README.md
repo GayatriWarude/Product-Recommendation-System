@@ -81,32 +81,18 @@ This allows users to discover products using either **text or an image**.
 
 ## 🔄 Application Workflow
 
-User
-  │
-  ├── Text Search
-  │       │
-  │       ▼
-  │   SerpApi Google Shopping
-  │       │
-  │       ▼
-  │   Product Results
-  │
-  └── Image Upload
-          │
-          ▼
-      SerpApi Google Lens
-          │
-          ▼
-      Visual Product Matches
-          │
-          ▼
-   Product Information
-   ├── Image
-   ├── Price
-   ├── Rating
-   ├── Reviews
-   ├── Source
-   └── Product Link
+1. User enters a product name or uploads a product image.
+2. Text search uses SerpApi Google Shopping.
+3. Image search uses SerpApi Google Lens.
+4. The application retrieves relevant product results.
+5. Users can view:
+   - Product image
+   - Price
+   - Rating
+   - Reviews
+   - Source
+   - Product link
+6. Users can open the product link to view or purchase the product.
 
 ## 🤖 Machine Learning Workflow
 
