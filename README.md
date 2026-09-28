@@ -134,18 +134,6 @@ The models were compared during the experimentation stage, while K-Means was sel
 * Matplotlib
 * Seaborn
 
-## 📁 Project Structure
-
-Product-Recommendation-System/
-│
-├── app.py
-├── Product Recommendation System.ipynb
-├── rating_short.csv
-├── product_features.csv
-├── requirements.txt
-├── .gitignore
-└── README.md
-
 ### Project Files
 
 | File                                  | Description                                       |
